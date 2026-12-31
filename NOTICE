@@ -1,0 +1,21 @@
+tinyasr-dictate
+Copyright 2026 alihaber
+
+This project is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This software builds upon and uses the following third-party open-source projects and datasets:
+
+1. tinyasr (Speech Recognition Engine)
+   Author: Dmytro Karaush
+   Repository: https://github.com/dkaraush/tinyasr
+   License: Apache License 2.0
+
+2. TinyASR Pretrained Quantized Models
+   Source: https://huggingface.co/TelegramMessenger/TinyASR
+   License: Apache License 2.0
+   Training corpus: Primarily YODAS v3 (ESPnet, https://huggingface.co/datasets/espnet/yodas3),
+   licensed under CC BY 3.0. See the upstream model repository for full per-language attribution.
+
+3. Silero VAD (Voice Activity Detection)
+   Repository: https://github.com/snakers4/silero-vad
+   License: MIT License
